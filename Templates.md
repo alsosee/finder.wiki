@@ -1,6 +1,6 @@
 Finder uses Go [text/template](https://pkg.go.dev/text/template) package for building the pages. Expect for a few exceptions, all pages are built using [index.gohtml](https://github.com/alsosee/finder/blob/main/templates/index.gohtml) template.
 
-## `index.gohtml`
+## index.gohtml
 
 This template used for most pages that display directory content and any opened file. Variables passed to that template:
 
@@ -101,4 +101,7 @@ Think of them as a functions that take some data and return a string, extracted 
 | Path      | string | Path to the referenced page | `Games/Video/2020/Cyberpunk 2077` |
 | Character | string | Name of the character       | `V`                               |
 
+## connections.gohtml
 
+`connections.gohtml` template is used to render list of pages referencing current page.
+It used, for example, to render list of characters played or voiced by a person.
