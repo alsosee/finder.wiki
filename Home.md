@@ -1,0 +1,1 @@
+Finder is a static site generator to display content in [info](https://github.com/alsosee/info) and [media](https://github.com/alsosee/media) Git repositories.
