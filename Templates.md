@@ -41,7 +41,7 @@ It only has `Name` and `Path` fields.
 | Name  | string | The name of the directory, used to render the breadcrumb | `Tabletop`       |
 | Path  | string | The path to the directory, used to build the URL         | `Games/Tabletop` |
 
-## Panel
+### Panel
 
 Panel is a directory with list of files and subdirectories.
 
