@@ -78,3 +78,27 @@ It is parsed from `.thumbs.yml` file in each directory in the [media](https://gi
 | ThumbHeight      | int    | Thumbnail width                                     | `324`                           |
 | ThumbTotalWidth  | int    | Thumbnail sprite width                              | `249`                           |
 | ThumbTotalHeight | int    | Thumbnail sprite height                             | `324`                           |
+
+`index.gohtml` uses two other templates to render pieces of the page.
+Think of them as a functions that take some data and return a string, extracted to a separate file to avoid code duplication.
+
+## reference.gohtml
+
+`reference.gohtml` template is used to render a rederence link in various places.
+
+| Name     | Type   | Description                                                | Example                           |
+|----------|--------|------------------------------------------------------------|-----------------------------------|
+| Path     | string | Path to the referenced page                                | `Games/Tabletop/Cyberpunk`        |
+| From     | string | Path to the page where the reference is used               | `Games/Video/2020/Cyberpunk 2077` |
+| HideType | bool   | If true, the type of the referenced page will not be shown | `false`                           |
+
+## character.gohtml
+
+`character.gohtml` template is used to render a character card on person pages.
+
+| Name      | Type   | Description                 | Example                           |
+|-----------|--------|-----------------------------|-----------------------------------|
+| Path      | string | Path to the referenced page | `Games/Video/2020/Cyberpunk 2077` |
+| Character | string | Name of the character       | `V`                               |
+
+
