@@ -28,4 +28,5 @@ graph TD
     T[thumbnailer/main] --regenerate--> M
     D --> C([CloudFlare Pages])
     C -.pull.-> P[media/pull]
+    P -.PR merge.-> M
 ```
