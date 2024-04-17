@@ -23,7 +23,10 @@ Along with other repositories, GitHub Actions form a pipleline:
 ```mermaid
 graph TD
     F[finder/main] --deploy--> D[finder/deploy]
+    F --indexx--> S[search/index]
+    FS[finder/schema] --schema--> SS[search/schema]
     I[info/main] --deploy--> D
+    I --indexx--> S
     M[media/main] --deploy--> D
     T[thumbnailer/main] --regenerate--> M
     D --> C([CloudFlare Pages])
