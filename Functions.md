@@ -16,3 +16,5 @@ Function uses `MEDIA` R2 bucket binding to access `media` bucket.
 `GHP_TOKEN` environment variable is required to be set in CloudFlare Pages settings to allow hitting GitHub API. That token should have `repo` scope.
 
 Function is triggered from `uploader_upload` JavaScript function in `index.gohtml` template, after image was cropped using `croppie` and `Jimp`.
+
+For local development run [r2upload](https://github.com/alsosee/r2upload) on port 8780.
